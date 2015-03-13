@@ -15,4 +15,4 @@ The first use we can think of is document indexation.
 2. mARC returns a description of our request (in the same form as the description of the document).  
 3. We look in the database for documents that have a description similar to the description of our request (just like a regular index lookup) and retrieve a list of documents that are relevant to our request.  
 
-Let's have a look at how we can communicate with a mARC Server to try this for real.
+**Next step: have a look at [how we can communicate with a mARC Server](https://github.com/marvinbotSAS/mARC-Server/wiki/1---Communicating-with-mARC) to try this for real.**
