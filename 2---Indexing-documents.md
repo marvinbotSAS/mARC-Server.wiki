@@ -12,7 +12,16 @@ String structure = "title CHAR 254, text STRING";
 CreateAMasterTable.main(connector,tableName,structure);
 ```
 
+If we wanted to keep a link with an external database, we could add an `document_id` column for instance.
+```java
+String structure = "title CHAR 254, text STRING, document_id CHAR 30";
+```
+
 Edit and launch `CreateAMasterTable.java` to create a master table on your mARC Server.  
 
-### Inserting our documents in the table
+### Inserting documents in the table
+
+Now that we have a master table, we can insert documents and tell the mARC to read them, update his knowledge and store a description of the document.  
+  
+Open `InsertLearnAndIndex.java` to have a look at the process. This is where you want to start hooking up your database and pushing your documents to the marc.
 
