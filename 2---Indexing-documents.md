@@ -26,4 +26,4 @@ Now that we have a master table, we can insert documents and tell the mARC to re
 Open `InsertLearnAndIndex.java` to have a look at the process. This is where you want to start hooking up your database and pushing your documents to the marc.
 
 
-**Next step : Querying**
+**Next step : [Querying](https://github.com/marvinbotSAS/mARC-Server/wiki/3---Querying)**
