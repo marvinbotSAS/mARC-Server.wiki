@@ -16,4 +16,4 @@ The mARC connector that handles the connections and protocol is located in `src/
 Open `src/marcfirststeps/HelloWorld.java` and replace the ip and port (`127.0.0.1` and `1254` in the example) by your mARC Server ip and port.  
 Launch the script and you should see `Connection was successfull.` as well as a list of server properties. Congratulations, your first encounter with mARC.  
 
-**Next step : indexing documents**
+**Next step : [indexing documents](/2---Indexing-documents)**
