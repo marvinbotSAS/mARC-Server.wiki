@@ -6,10 +6,13 @@ We call the database table containing the documents to index a **Master table**.
 Let's create a master table with a `title` field (limited to 254 characters) and a `text` field with will contain a string (up to 2GB). It will be named "myTable" but you can name it whatever you want.
 
 ```java
-Connector connector = new Connector();
 ConnectToAmARCServer.doIt(connector, "127.0.0.1", "1254");
-CreateAMasterTable.doIt(connector, "myTable","title CHAR 254, text STRING");
+String tableName = "myName";
+String structure = "title CHAR 254, text STRING";
+CreateAMasterTable.main(connector,tableName,structure);
 ```
+
+Edit and launch `CreateAMasterTable.java` to create a master table on your mARC Server.  
 
 ### Inserting our documents in the table
 
